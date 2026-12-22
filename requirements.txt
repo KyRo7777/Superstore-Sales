@@ -1,0 +1,11 @@
+pandas
+numpy
+scipy
+matplotlib
+statsmodels
+pytest
+reportlab
+pypdfium2
+nbformat
+nbclient
+ipykernel
